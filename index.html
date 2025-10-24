@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ziyoda</title>
+    <style>
+        *
+        {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body
+        {
+            display: flex;
+            min-height: 100vh;
+            background: #131313;
+        }
+
+        .pl
+        {
+            margin: auto;
+        }
+
+        .neon
+        {
+            width: 300px;
+            height: 100px;
+            position: relative;
+            transition: 500ms;
+            display: flex;
+            overflow: hidden;
+        }
+
+        .neon:hover
+        {
+            transition-delay: 1000ms;
+            background: #0ff;
+            box-shadow: 0px 0px 10px #0ff,
+                        0px 0px 20px #0ff,
+                        0px 0px 50px #0ff,
+                        0px 0px 80px #0ff,
+                        0px 0px 100px #0ff;
+        }
+
+        .lines
+        {
+            position: absolute;
+        }
+
+        .neon:hover .lines
+        {
+            transition: 1000ms;
+            transition-delay: calc(250ms * var(--i));
+        }
+
+        .linesTB
+        {
+            width: 100%;
+            height: 2px;
+        }
+
+        .linesRL
+        {
+            width: 2px;
+            height: 100%;
+        }
+
+        .line_01
+        {
+            left: -100%;
+            top: 0;
+            background: linear-gradient(-90deg, #0ff, #00000000);
+        }
+
+        .neon:hover .line_01
+        {
+            left: 100%;
+        }
+
+        .line_02
+        {
+            right: 0;
+            top: -100%;
+            background: linear-gradient(0deg, #0ff, #00000000);
+        }
+
+        .neon:hover .line_02
+        {
+            top: 100%;
+            
+        }
+
+        .line_03
+        {
+            right: -100%;
+            bottom: 0;
+            background: linear-gradient(90deg, #0ff, #00000000);
+        }
+
+        .neon:hover .line_03
+        {
+            right: 100%;
+        }
+
+        .line_04
+        {
+            left: 0;
+            bottom: -100%;
+            background: linear-gradient(180deg, #0ff, #00000000);
+        }
+
+        .neon:hover .line_04
+        {
+            bottom: 100%;
+        }
+        
+        #ziyoda
+        {
+            margin: auto;
+            text-transform: uppercase;
+            color: #131313;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="pl">
+        <div class="neon">
+            <span class="lines linesTB line_01" style="--i:0;"></span>
+            <span class="lines linesRL line_02" style="--i:1;"></span>
+            <span class="lines linesTB line_03" style="--i:2;"></span>
+            <span class="lines linesRL line_04" style="--i:3;"></span>
+
+            <h1 id="ziyoda">ziyodaxon</h1>
+        </div>
+    </div>
+</body>
+</html>
